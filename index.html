@@ -41,8 +41,8 @@
       // 你换成自己的LLM接口即可
       const res = await fetch("https://api.deepseek.com/chat/completions", {
         method:"POST",
-        headers:{"Content-Type":"application/json"},
-        "Authorization": "Bearer sk-cf5627548e154738bdacfa14053918c7" 
+        headers:{"Content-Type":"application/json",
+        "Authorization": "Bearer sk-cf5627548e154738bdacfa14053918c7" }
         body:JSON.stringify({
           model: "deepseek-v4-flash",
           messages: [{role:"user",content:"Paraphrase this text: "+text}]
